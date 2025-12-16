@@ -93,9 +93,9 @@ npm run build
 **URL**: [https://github.com/aleenamalik12354-bot/weather_app.git](https://github.com/aleenamalik12354-bot/weather_app.git)
 
 ## 🔑 API Configuration
-The project uses the OpenWeatherMap API. The API key is currently embedded in `src/services/weatherApi.js` for demonstration purposes.
--   **Base URL**: `https://api.openweathermap.org/data/2.5`
--   **Units**: Metric (Celsius)
+The project uses the **Open-Meteo API**, which is a free and open-source weather API that does **not** require an API key.
+-   **Base URL**: `https://api.open-meteo.com/v1`
+-   **Features**: No API key needed, unlimited free access for non-commercial projects.
 
 ## 🎨 Theme Details
 -   **Primary Colors**: Cyan, Blue, Purple, Pink (used in gradients).
